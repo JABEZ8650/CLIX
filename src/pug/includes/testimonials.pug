@@ -1,0 +1,47 @@
+.testimonials
+    .container.testimonials__container
+        .testimonials__head
+            .caption.testimonials__caption Wall of love
+            h2.testimonials__title Words from our fans
+        .testimonials__inner
+            .testimonials__group
+                mixin testimonialsItem(quote, avatarUrl, name, role)
+                    .testimonials__item
+                        blockquote.testimonials__quote=quote
+                        .testimonials__details
+                            .testimonials__avatar
+                                img(src=avatarUrl alt=name)
+                            div
+                                .testimonials__name=name
+                                .testimonials__role=role
+                +testimonialsItem(
+                    "Clix's customer support is second to none! They’re like my tech superheroes, always there when I need them.",
+                    "images/testimonials/jessica-saunders.png",
+                    "Jessica Saunders",
+                    "Globalnomads")
+                +testimonialsItem(
+                    "I was skeptical at first, but now I can't imagine our content operations without it. It's that impactful.",
+                    "images/testimonials/mark-erixon.png",
+                    "Mark Erixon",
+                    "Vid capital intl")
+                +testimonialsItem(
+                    "Adopting this software was a breeze. It's made everyday tasks so much simpler.",
+                    "images/testimonials/melanie-hurst.png",
+                    "Melanie Hurst",
+                    "Cyberleap")
+            .testimonials__group
+                +testimonialsItem(
+                    "The analytics feature is like having a personal fortune teller. It's been instrumental in guiding our business decisions.",
+                    "images/testimonials/alicia-barker.png",
+                    "Alicia Barker",
+                    "Cyberleap")
+                +testimonialsItem(
+                    "Switched to Clix last month, and I'm already seeing results. Best decision for our team!",
+                    "images/testimonials/becky-snider.png",
+                    "Becky Snider",
+                    "Floclips")
+                +testimonialsItem(
+                    "The efficiency boost is undeniable. This platform has transformed our workflow, forever.",
+                    "images/testimonials/jim-bradley.png",
+                    "Jim Bradley",
+                    "Vid capital intl")

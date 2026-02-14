@@ -1,0 +1,12 @@
+doctype html
+html(lang="en")
+    head
+        include head
+    body(style="opacity: 0")
+        block content
+        // scripts
+        block scripts
+            script(src="js/lib/scroll-lock.min.js")
+            script(src="js/lib/slide-element.min.js")
+            script(src="js/modules/pricing.js" type="module")
+            script(src="js/app.js")

@@ -1,0 +1,18 @@
+.hero(name='home')
+    .container
+        .hero__inner    
+            .caption.hero__caption Video editing
+            h1.hero__title Amazingly simple
+            p.hero__text We designed CLIX AI Video Editor to be an easy to use, quick to learn and surprisingly powerful.
+            button.button    
+                span.button__inner    
+                    span.button__icon    
+                        svg(width='24' height='24' viewbox='0 0 24 24' fill='black')
+                            path(d='M17.347 2.068a1 1 0 0 1 .623 1.062l-.848 6.368h3.833l.638.017c.186.017.523.062.825.295a1.5 1.5 0 0 1 .582 1.132c.014.382-.146.683-.24.844a7.47 7.47 0 0 1-.357.53l-.02.028-6.588 9.235a1 1 0 0 1-1.803-.713l.848-6.368h-3.833c-.221 0-.449 0-.638-.017s-.523-.062-.825-.295a1.5 1.5 0 0 1-.582-1.132c-.014-.382.146-.683.24-.844s.229-.35.357-.53l.02-.028 6.588-9.235a1 1 0 0 1 1.18-.349zM8.99 16.498a1 1 0 1 1 0 2H3.497a1 1 0 1 1 0-2H8.99zm-2.497-5.5a1 1 0 1 1 0 2H1.999a1 1 0 1 1 0-2h4.494zm2.497-5.5a1 1 0 1 1 0 2H3.996a1 1 0 1 1 0-2H8.99z')
+                    span.button__title Try it now
+                span.button__glows    
+        .hero__preview
+            picture
+                source(srcset='images/hero@2x.webp 2x, images/hero.webp 1x' type='image/webp')
+                source(srcset='images/hero@2x.png 2x, images/hero.png 1x' type='image/png')
+                img(src='images/hero.png' alt='Hero')
